@@ -1,0 +1,49 @@
+=== F7
+ok   F7: sweep determinant det dS/d(gamma,t,a,b) = gamma
+ok   F7: stage has constant Jacobian determinant 119377 = 19*61*103 (Gao p. 29)
+ok   F7: E_i o stage has no term of weight < i (i = 1..4): x^i divides E_i o stage, the map is polynomial
+ok   F7: x = 0 chart is triangular with diagonal ['1', '61', '-103', '-19'] (expected [1, 61, -103, -19]): bijection onto c = 0
+     x=0 chart: v2 = 1*y^1; v3 = -722*y^2 + 61*z1^1; v4 = 72851307/19*y^3 + -24938/19*y^1z1^1 + -103*z2^1; v5 = 130524671288/19*y^4 + 1724330/19*y^2z1^1 + -1188*z1^2 + -5845*y^1z2^1 + -19*z3^1
+ok   F7: Jacobian determinant = 119377 exactly at 3 random rational points (forward-mode differentiation)
+ok   F7: F_3: fibre sizes over all 243 targets equal the rule (simple roots of R in F_p; boundary formula); sizes met [0, 1, 2] (0s)
+ok   F7: F_5: fibre sizes over all 3125 targets equal the rule (simple roots of R in F_p; boundary formula); sizes met [0, 1, 2, 3, 4] (0s)
+ok   F7: F_7: fibre sizes over all 16807 targets equal the rule (simple roots of R in F_p; boundary formula); sizes met [0, 1, 2, 3, 4] (0s)
+ok   F7: F_11: fibre sizes over all 161051 targets equal the rule (simple roots of R in F_p; boundary formula); sizes met [0, 1, 2, 3, 4, 5] (2s)
+ok   F7 certificate, size 10: pattern {2: 1} at Y = (0, 0, 2, 2) mod 7, held fixed ['H2[0]', 'V[0]', 'V[1]']: square system, det = 3 mod 7
+ok   F7 certificate, size 9: pattern {3: 1} at Y = (0, 0, 2, 6) mod 7, held fixed ['H3[0]', 'V[0]']: square system, det = 6 mod 7
+ok   F7 certificate, size 8: pattern {2: 2} at Y = (0, 1, 1, 5) mod 7, held fixed ['H2[0]', 'H2[1]']: square system, det = 2 mod 7
+ok   F7 certificate, size 7: pattern {3: 1, 2: 1} at Y = (1, 4, 6, 3) mod 7, held fixed ['H3[0]']: square system, det = 4 mod 7
+ok   F7 certificate, size 6: pattern {2: 3} at Y = (1, 2, 0, 4) mod 7, held fixed ['H2[0]']: square system, det = 3 mod 7
+ok   F7 certificate, size 5: pattern {3: 1, 2: 2} at Y = (11, 11, 8, 8) mod 13, held fixed []: square system, det = 10 mod 13
+ok   F7 certificate, size 4: pattern {2: 4} at Y = (6, 6, 1, 0) mod 7, held fixed []: square system, det = 3 mod 7
+ok   F7 rational witness Y = (0, 0, 0, 0): one root of multiplicity 5, all other roots simple: size 7
+ok   F7 rational witness Y = (0, 0, -1, 0): one root of multiplicity 3, all other roots simple: size 9
+ok   F7 rational witness Y = (-9, 0, -1, 9): one root of multiplicity 2, all other roots simple: size 10
+ok   F7: R_Y squarefree at Gao's witness Y = (1,2,-1,3): size 12
+ok   F7: R_Y' = t^4 + B t^2 + D + A modulo 2
+=== degree 13
+ok   degree 13: X1 = 8 t^2 e + 8 t l - e + 8t^14 - 13t^12 - 80t^4 + 72t^3 + 30t^2 - 18t   (the manuscript prints 8te: misprint)
+ok   degree 13: sweep determinant = gamma
+ok   degree 13: E_i(1,1,0,0) = 0, det dE = 1, L = (dE)^(-1) has the rows printed in the manuscript
+ok   degree 13: E_i o stage has no term of weight < i (i = 1..4): x^i divides E_i o stage, the map is polynomial
+ok   degree 13: x = 0 chart is triangular with diagonal ['1', '1', '1', '1'] (expected [1, 1, 1, 1]): bijection onto c = 0
+     x=0 chart: v2 = 1*y^1; v3 = 20650996*y^2 + 1*z1^1; v4 = -423425470383280*y^3 + -61800088*y^1z1^1 + 1*z2^1; v5 = 6506347814795530904608*y^4 + 1266359498236192*y^2z1^1 + 10260224*y^1z2^1 + 46229116*z1^2 + 1*z3^1
+ok   degree 13: Jacobian determinant = 1 exactly at 3 random rational points (forward-mode differentiation)
+ok   degree 13: F_3: fibre sizes over all 243 targets equal the rule (simple roots of R in F_p; boundary formula); sizes met [0, 1, 2] (0s)
+ok   degree 13: F_5: fibre sizes over all 3125 targets equal the rule (simple roots of R in F_p; boundary formula); sizes met [0, 1, 2, 3] (0s)
+ok   degree 13: F_7: fibre sizes over all 16807 targets equal the rule (simple roots of R in F_p; boundary formula); sizes met [0, 1, 2, 3, 7] (0s)
+ok   degree 13: F_11: fibre sizes over all 161051 targets equal the rule (simple roots of R in F_p; boundary formula); sizes met [0, 1, 2, 3, 10] (2s)
+ok   degree 13: gamma=0 chart: (p,q,r,s) = (j(1-18h), j^2(h-9h^2), j^3(h^2+k), j^4(9h^4+h^3+m)); so j^2 = p^2+36q and k, m are determined
+ok   degree-13 certificate, size 8: pattern {3: 1, 2: 1} at (u,v,w,z) = (2, 1, 10, 1) mod 11, held fixed ['H2[0]']: square system, det = 7 mod 11
+ok   degree-13 certificate, size 7: pattern {2: 3} at (u,v,w,z) = (10, 1, 4, 5) mod 11, held fixed ['H2[0]']: square system, det = 10 mod 11
+ok   degree-13 certificate, size 11: pattern {2: 1} at (u,v,w,z) = (0, 0, 1, 1) mod 7, held fixed ['H2[0]', 'V[0]', 'V[1]']: square system, det = 1 mod 7
+ok   degree-13 certificate, size 10: pattern {3: 1} at (u,v,w,z) = (0, 1, 3, 3) mod 7, held fixed ['H3[0]', 'V[0]']: square system, det = 1 mod 7
+ok   degree-13 certificate, size 9: pattern {2: 2} at (u,v,w,z) = (1, 0, 1, 2) mod 7, held fixed ['H2[0]', 'H2[1]']: square system, det = 1 mod 7
+ok   degree-13 rational witness with multiple roots [(1, 2)]: pattern [2], size 11, (u,v,w,z) = [-8, 5, 1, 1]
+ok   degree-13 rational witness with multiple roots [(1, 3)]: pattern [3], size 10, (u,v,w,z) = [-67, 123, -58, 1]
+ok   degree-13 rational witness with multiple roots [(1, 2), (-1, 2)]: pattern [2, 2], size 9, (u,v,w,z) = [-6, 0, 5, 0]
+ok   degree-13 rational witness with multiple roots [(1, 4)]: pattern [4], size 9, (u,v,w,z) = [-286, 780, -715, 220]
+ok   t^13 - 1 squarefree: size 13
+ok   13R - tR' = 10ut^3 + 11vt^2 + 12wt + 13z
+elapsed 8.1s
+PASS

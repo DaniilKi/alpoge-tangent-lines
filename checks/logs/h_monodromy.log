@@ -1,0 +1,37 @@
+ok   Res_t(R120, R120') divisible by the leading coefficient -5120
+ok   generic discriminant divisible by 2^77 3^9 5^8
+ok   disc_t(R120)/(2^77 3^9 5^8) is the square of a polynomial in Z[A,B,C] (exact square root, squared back)
+ok   square root = +-f5*f10, irreducible of total degrees 5 and 10: [(5, 1), (10, 1)]
+ok   f5 = Res_t(H,K) up to the constant -4096 (so disc = c * Res(H,K)^2 * f10^2, as -120R' = H g'^2 predicts)
+ok   square class of 2^77 3^9 5^8 is 6; lc^18 is a square
+ok   300 random integer targets: univariate discriminant = 2^77 3^9 5^8 * (integer square), positive
+ok   120 R at (A,B,C) = (0,-60,-48) equals -5120 (t^10+75t^6-72t^5-54)
+ok   disc f = 2^21 3^27 5^22 (= {2: 21, 3: 27, 5: 22})
+ok   f mod 31 irreducible; f mod 7 of type (7,2,1) (flint and sympy agree)
+ok   Frobenius types of f at good primes < 3000: 34 distinct cycle types, odd ones present (consistent with S10)
+ok   D_10 = 1334961, D_10/10! = 16481/44800
+ok   brute force: #F_p-preimages of T under the expanded F5 = #F_p-roots of f for p in [7, 11, 13, 17, 19, 23, 31, 37, 41, 43]
+--- F4
+     disc(s^5+s^4+6) = {2: 4, 3: 3, 13: 1, 17: 1, 43: 1}
+ok   s^5+s^4+6: irreducible mod 19 (5-cycle), type (3, 2) mod 7 (a power is a transposition): Galois group S5
+     disc_s(s^5+s^4+Ds+6) = 1 [('256*D^5 - 27*D^4 - 216*D^3 - 1800*D^2 - 540000*D + 4105296', 1)]
+ok   disc_s P restricted to the line A=B=0 has an irreducible factor of odd multiplicity: disc_s P is not a square in Qbar[A,B,D]
+ok   D_5/5! = 44/120 = 11/30
+ok   brute force: #F_p-preimages of (1,-8/9,-2/3,16/9) under the expanded F4 = #F_p-roots of s^5+s^4+6 for p in [5, 7, 19, 23, 29, 31, 37, 41]
+--- F7
+     R_Y at Y=(1,2,-1,3): t**12 - 4*t**11 + 16*t**10 - 26*t**9 + 36*t**8 - 12*t**7 - 8*t**6 - 43*t**5 + 8*t**4 + 12*t**3 + 18*t**2 + 8*t - 2 ; disc = {2: 4, 7: 2, 359: 1, 1461930780086181484771: 1}
+     decisive primes: {'irr': (3, (12,)), 'odd': (3, (12,)), 'cyc': (11, (7, 5), 7)}
+ok   R_Y, Y=(1,2,-1,3): irreducible mod 3; type (7, 5) mod 11 (a power is a 7-cycle); odd type (12,) mod 3: Galois group S12 (Jordan)
+     disc_t R_Y on the line Y=(lam,2,-1,3): degree 26 in lam, factor degrees/multiplicities [(26, 1)]
+ok   disc_t R_Y restricted to that line has a factor of odd multiplicity: not a square in Qbar[A,B,C,D]
+ok   D_12 = 176214841; D_12/12! = 16019531/43545600
+--- degree 13
+ok   disc(t^13 + t + 1) = 13^13 + 12^12 = 311791207040509
+     decisive primes: {'cyc': (5, (7, 5, 1), 7), 'irr': (19, (13,)), 'odd': (23, (10, 3))}
+ok   t^13+t+1: irreducible mod 19; type (7, 5, 1) mod 5 (a power is a 7-cycle); odd type (10, 3) mod 23: Galois group S13
+ok   trinomial discriminant computed: 8916100448256*w^13 + 302875106592253
+ok   disc_t(t^13 + w t + 1) = 8916100448256*w^13 + 302875106592253 has a factor of odd multiplicity: disc_t R is not a square in Qbar[u,v,w,z]
+ok   D_13 = 2290792932; D_13/13! = 63633137/172972800
+     target of the degree-13 map with R = t^13+t+1: (u,v,w,z)=(0,0,1,1): A=10/3, B=9/5, K=1-A=-7/3, L0=1+B=14/5
+elapsed 34.7s
+PASS

@@ -1,0 +1,30 @@
+ok   F5: degrees 3,12,14,16, det J = 160/29 identically (flint; term counts [2, 24, 34, 54])
+ok   Lemma 4.1: translated sweep equations A, B, C
+ok   Lemma 4.1: Jacobian in (g',t,b) is g'^2
+ok   original sweep: det dS/d(gamma,w1,w2) = gamma^2 (Gao's table: det J(F0) = gamma^3)
+ok   Lemma 4.1: with b = u+t^2, g' = H+240tu:  A-eq identically, B-eq = -120(u^2-U), C-eq = Hu-K
+ok   R = K^2 - H^2 U: degree 10, leading coefficient -128/3
+ok   NEW: -120 R'(t) = H (H^2 + 480 t K + 57600 t^2 U) identically in Q[A,B,C,t]
+ok   NEW: (H+240tu)^2 = M + 480 t (Hu-K) + 57600 t^2 (u^2-U): g'^2 = M on the fibre
+ok   NEW: (H^2+240tK)^2 = 57600 t^2 R - 120 H R'
+ok   163 rational targets (c != 0): rule of Theorem B(1) = simplified rule; every predicted point lifted to an exact preimage of the expanded F5 (in Q[t]/(factor), or Q(sqrt U) at H=K=0).  Sizes met: {0: 2, 4: 16, 7: 63, 10: 82}
+ok   sizes met in the sample are exactly 0, 4, 7, 10
+ok   (A,B,C) = (-80,-180,-48): 9 distinct roots of R, 8 simple, one double root with H=K=0 carrying two points: size 10
+ok   T(z) is the image of (g',t,b) = (0,1,z)
+ok   image of (0,0,1) is (0,-120,0)
+ok   weighted homogeneity: weights (3,1,2) on (g',t,b), (3,4,5) on (A,B,C)
+ok   along T(z): (t-1)^3 | R, Q = -3R/(128 (t-1)^3) monic of degree 7, Q(1) = -900 (z-1)^3
+ok   disc_t Q = kappa (z-1)^6 p3^2 p4^2 with kappa = -2657205000000000 (sympy)
+ok   p3, p4 irreducible over Q
+ok   saturated Groebner counts on the critical family: z=1: 4 (=4), p3(z)=0: 21 (=3*7), p4(z)=0: 16 (=4*4), z=2: 7 (=7)
+ok   rule gives 7 at T(z) for 87 rational z != 1
+ok   T(1) = (-80,-60,-48): 4;  (0,-120,0): 4;  origin: 0
+ok   x=0 chart: v2 = y, v3 = -z - 1437 y^2/1682, v4 = -160 t/29 + poly(y,z): triangular bijection onto c=0 (v4 = 1629343/1414562*y^3 z^0 t^0 + -99879/841*y^1 z^1 t^0 + -160/29*y^0 z^0 t^1)
+ok   gamma=0 chart: v2 = j+mh, v3 = jh+mk, v4 = -m h^3/3 + v2 k (m = 51/29), and v2^3 - 3m v2 v3 + 3m^2 v4 = j^3
+ok   45 rational boundary targets: x=0 point and the three points with j^3 = Theta lifted exactly (in Q[j]/(factor of j^3-Theta)); sizes met {1: 15, 4: 30}
+ok   F_7: brute-force fibre sizes of the expanded F5 over all 2401 targets equal the simplified rule over the field (simple roots; +#sqrt(U) at H=K=0, t != 0; boundary 1+#cube roots).  Sizes met [0, 1, 2, 3, 4]  (0s)
+ok   F_11: brute-force fibre sizes of the expanded F5 over all 14641 targets equal the simplified rule over the field (simple roots; +#sqrt(U) at H=K=0, t != 0; boundary 1+#cube roots).  Sizes met [0, 1, 2, 3, 4]  (0s)
+ok   F_13: brute-force fibre sizes of the expanded F5 over all 28561 targets equal the simplified rule over the field (simple roots; +#sqrt(U) at H=K=0, t != 0; boundary 1+#cube roots).  Sizes met [0, 1, 2, 3, 4, 5]  (0s)
+ok   F_49: brute-force fibre sizes of the expanded F5 over all 5764801 targets equal the simplified rule over the field (simple roots; +#sqrt(U) at H=K=0, t != 0; boundary 1+#cube roots).  Sizes met [0, 1, 2, 3, 4, 5, 6, 7]  (44s)
+elapsed 46.4s
+PASS

@@ -1,0 +1,5 @@
+leanrun: slot slot1, free 15 GB, compiling lean/GaoDerange.lean
+'numDerangements_ten' depends on axioms: [propext]
+'card_derangements_ten' depends on axioms: [propext, Classical.choice, Quot.sound]
+'derangement_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+leanrun: exit 0

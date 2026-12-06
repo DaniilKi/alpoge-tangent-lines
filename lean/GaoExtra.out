@@ -1,0 +1,11 @@
+leanrun: slot slot1, free 16 GB, compiling lean/GaoExtra.lean
+'derangements_5' depends on axioms: [propext]
+'derangements_12' depends on axioms: [propext]
+'derangements_13' depends on axioms: [propext]
+'density_5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'density_12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'density_13' depends on axioms: [propext, Classical.choice, Quot.sound]
+'F4_target' depends on axioms: [propext, Classical.choice, Quot.sound]
+'deg13_target' depends on axioms: [propext, Classical.choice, Quot.sound]
+'third_identity' depends on axioms: [propext, Quot.sound]
+leanrun: exit 0
