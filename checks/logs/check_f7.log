@@ -1,0 +1,40 @@
+ok   E_i = S_i/gamma^i are polynomials in (gamma,u1,u2,u3)
+ok   stage is an elementary polynomial automorphism with constant Jacobian determinant 119377
+ok   x^(i+1) divides E_i o stage identically in (y,z1,z2,z3): F7 is polynomial (also at x=0)
+     boundary polynomials at x=0: [y, -722*y**2 + 61*z1, 72851307*y**3/19 - 24938*y*z1/19 - 103*z2, 130524671288*y**4/19 + 1724330*y**2*z1/19 - 5845*y*z2 - 1188*z1**2 - 19*z3]
+ok   sweep determinant: det d(S1..S4)/d(gamma,t,a,b) = gamma identically; with the chain  x^10 * det(stage) * gamma^8 * gamma^2 * (gamma x)^(-10)  the Jacobian of F7 is det(stage)
+ok   Jacobian determinant of F7 equals 119377 at a random rational point
+ok   Jacobian determinant of F7 equals 119377 at a random rational point
+ok   Jacobian determinant of F7 equals 119377 at a random rational point
+ok   R_Y(t) = a^2+a+t b+t^3+Y1 t-Y2 is monic of degree 12
+ok   S(gamma,t,a(t),b(t)) = Y holds modulo R_Y(t) (so every root of R_Y gives a sweep solution)
+ok   gamma(t) = R_Y'(t) modulo R_Y(t)
+ok   X = (X1, G2+tX1, ...) with X1=-det J(G2,G3,G4) as in Thm 4.11
+ok   explicit polynomial inverse of the stage
+ok   exact lift of a rational simple root: F7(source) = target  (c=2/3)
+ok   exact lift of a rational simple root: F7(source) = target  (c=2)
+ok   exact lift of a rational simple root: F7(source) = target  (c=1/2)
+ok   exact lift of a rational simple root: F7(source) = target  (c=1)
+ok   exact lift of a rational simple root: F7(source) = target  (c=1/2)
+ok   exact lift of a rational simple root: F7(source) = target  (c=1)
+ok   200 rational targets: gcd formula equals the count of simple roots from exact factorisation over Q
+     sizes met: {('b', 1): 15, ('b', 2): 33, ('i', 7): 3, ('i', 9): 3, ('i', 10): 66, ('i', 12): 80}
+ok   no interior sample has a size outside {4,...,10,12}
+ok   boundary: x=0 point exists for every target; for p != 0 the gamma=0 point (x=1/p) maps exactly onto the target
+     E_i(gamma=0,u) = [1, u1, u1**3 + u1**2 + u2, u1**4 + u1**3 + u3]  => p = j, q = j^2 u1, r = j^3(u1^3+u1^2+u2), s = j^4(u1^4+u1^3+u3)
+ok   gamma=0 chart: p = j forces x = 1/p, so a second boundary point exists iff p != 0 and is then unique
+ok   x=0 chart: triangular with diagonal [1, 61, -103, -19]
+ok   R' = b(t)+A (mod 2) identically; b(t)+A = t^4 + B t^2 + D + A (mod 2) is monic of degree 4
+     Hensel certificates (size, pattern {multiplicity: number of roots}, prime, target mod p = (A,B,C,D), coordinates held fixed):
+       size 10  {2: 1}  p=7  (0, 0, 2, 2)  fixed ['H2[0]', 'V[0]', 'V[1]']
+       size  9  {3: 1}  p=7  (0, 0, 2, 6)  fixed ['H3[0]', 'V[0]']
+       size  8  {2: 2}  p=7  (0, 1, 1, 5)  fixed ['H2[0]', 'H2[1]']
+       size  7  {3: 1, 2: 1}  p=7  (1, 4, 6, 3)  fixed ['H3[0]']
+       size  6  {2: 3}  p=7  (1, 2, 0, 4)  fixed ['H2[0]']
+       size  5  {3: 1, 2: 2}  p=13  (11, 11, 8, 8)  fixed []
+       size  4  {2: 4}  p=7  (6, 6, 1, 0)  fixed []
+ok   every size 10,9,8,7,6,5,4 is attained at a complex (algebraic) target: the multiplicity pattern lifts (invertible Jacobian mod p)
+ok   p=7: all 16807 targets: brute-force F_p-fibre size over F_p^5 equals the sweep prediction (sizes met [0, 1, 2, 3, 4])
+ok   p=11: all 161051 targets: brute-force F_p-fibre size over F_p^5 equals the sweep prediction (sizes met [0, 1, 2, 3, 4, 5])
+elapsed 30.1s
+PASS

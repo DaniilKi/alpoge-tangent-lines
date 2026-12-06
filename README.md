@@ -12,3 +12,9 @@ Levent Alpöge constructed the map. David Speyer gave the tangent-line interpret
 python -m pip install sympy
 python check_map.py
 ```
+
+## Companion note
+
+[Fibre cardinalities of Gao's Keller-type maps (PDF)](gao-fibre-cardinalities.pdf) · [Source](gao-fibre-cardinalities.md) · [Exact checks](checks/)
+
+A companion to the note above. It gives, for Gao's higher-dimensional maps $F_4$, $F_5$, $F_7$ and one degree-13 member, an exact rule for the number of preimages of every target, the sets of fibre sizes, and the monodromy of the ten-sheeted cover of $F_5$. One part (no fibre of $F_7$ with fewer than four points at non-zero first coordinate) is reported, not re-derived. Run `python checks/run_all.py` (needs sympy, python-flint, numpy).

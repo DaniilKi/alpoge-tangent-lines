@@ -1,0 +1,59 @@
+ok   F5 component degrees 3,12,14,16
+ok   Jacobian determinant = 160/29
+ok   translated sweep: A=g+160t^3-240bt, B=gt+60t^4-120b^2, C=gb-240b^2 t+240b t^3-48t^5  (g=29 gamma)
+ok   sweep Jacobian in (g,t,b) equals g^2
+ok   with b=u+t^2, g=H+240 t u:  (A-eq) holds identically, (B-eq) = -120(u^2-U), (C-eq) = Hu-K
+ok   R = K^2-H^2 U has degree 10, leading coefficient -128/3 for every target (map is finite of degree <= 10)
+ok   targets of the critical points (g=0,t=1,b=z) are (80(2-3z), 60(1-2z^2), -48(1-5z+5z^2))
+ok   (t-1)^3 divides R along the critical family
+ok   Q = -3R/(128 (t-1)^3) is monic of degree 7
+ok   Q(1) = -900 (z-1)^3
+     disc_t(Q) factorisation: constant -2657205000000000 factors (deg, mult): [(3, 2), (4, 2), (1, 6)]
+     factors: [(125*z**3 - 243*z**2 + 156*z - 33, 2), (480*z**4 - 480*z**3 - 429*z**2 + 648*z - 194, 2), (z - 1, 6)]
+ok   disc_t(Q) = const (z-1)^6 p3(z)^2 p4(z)^2
+ok   p3 and p4 are irreducible over Q
+     rational z not in {1, roots}: counts {7}
+     z=1: 4  p3 root: 7 (projected simple roots 5 )  p4 root: 4 (projected simple roots 4 )
+ok   critical family: counts 7 (z generic), 4 (z=1), 7 (p3(z)=0), 4 (p4(z)=0)
+ok   at p3(z)=0 the 'projected simple root' rule would give 5, not 7 (the double root with H=K=0 lifts to two points)
+ok   critical orbit t=0, b!=0 (target (0,-120 b^2,0)): size 4;  origin (A,B,C)=0: size 0
+ok   target (-80,-180,-48) has 10 points, as do its weighted rescalings
+ok   there the projection R has a double root (9 distinct roots) yet the fibre has 10 points: two points share t
+     x=0 chart: [y, -(1437*y**2 + 1682*z)/1682, (-7804480*t + 1629343*y**3 - 167996478*y*z)/1414562]
+ok   x=0 chart: triangular in (y,z,t) -> (v2,v3,v4) (unit diagonal -1.. up to constants): one point per boundary target
+     gamma=0 chart: v2,v3,v4 = [j*(51*u1 + 29)/29, j**2*(29*u1 + 51*u2)/29, -j**3*(17*u1**3 - 51*u1*u2 - 29*u2)/29]
+ok   gamma=0 chart with h=u1/x, k=u2/x^2:  p=j+m h, q=jh+m k, r=-m h^3/3 + p k   (m=51/29)
+ok   hence j^3 = p^3 - 3 m p q + 3 m^2 r
+ok   chart (j,h,k) -> (v2,v3,v4) has nonzero Jacobian
+     number of exact targets: 200
+ok   all sampled sizes lie in {0,4,7,10} off the boundary and {1,4} on it: {('b', 1): 16, ('b', 4): 24, ('i', 0): 4, ('i', 4): 10, ('i', 7): 50, ('i', 10): 96}
+ok   every size in the list occurs in the sample
+ok   saturated Groebner basis (dim of Q[g,t,b,w]/(system, wg-1)) equals the rule at 28 rational targets
+ok   p=7: all 2401 targets: brute-force fibre size over F_p^4 equals the sweep prediction (sizes met [0, 1, 2, 3, 4])
+ok   p=11: all 14641 targets: brute-force fibre size over F_p^4 equals the sweep prediction (sizes met [0, 1, 2, 3, 4])
+ok   p=13: all 28561 targets: brute-force fibre size over F_p^4 equals the sweep prediction (sizes met [0, 1, 2, 3, 4, 5])
+     generic discriminant (of 120 R): constant 1161879243529040334264729600000000  factors (total degree, mult): [(5, 2), (10, 2)]
+ok   disc_t(R) = 2^77 3^9 5^8 * f5^2 f10^2: square class of the constant is 6, remaining factor is a square
+     (leading coefficient of 120R is -5120; disc of the monic polynomial differs by lc^18, a square)
+     specialisation 120R = (-5120)*x^10 + (-384000)*x^6 + 368640*x^5 + 276480
+     Frobenius types at good primes < 200: {7: (7, 2, 1), 11: (8, 1, 1), 13: (7, 2, 1), 17: (5, 3, 2), 19: (6, 4), 23: (5, 2, 2, 1), 29: (4, 3, 2, 1), 31: (10,), 37: (7, 2, 1), 41: (7, 2, 1), 43: (8, 2), 47: (6, 2, 1, 1), 53: (8, 2), 59: (5, 4, 1), 61: (6, 2, 2), 67: (4, 4, 1, 1), 71: (8, 2), 73: (7, 3), 79: (6, 3, 1), 83: (6, 2, 2), 89: (5, 4, 1), 97: (4, 3, 2, 1), 101: (3, 3, 3, 1), 103: (6, 2, 2), 107: (10,), 109: (4, 4, 2), 113: (7, 2, 1), 127: (10,), 131: (5, 4, 1), 137: (5, 2, 1, 1, 1), 139: (5, 2, 2, 1), 149: (6, 4), 151: (10,), 157: (10,), 163: (9, 1), 167: (7, 3), 173: (4, 4, 1, 1), 179: (3, 2, 2, 2, 1), 181: (8, 1, 1), 191: (6, 2, 1, 1), 193: (9, 1), 197: (3, 3, 3, 1), 199: (4, 2, 2, 1, 1)}
+ok   p=31: ten-cycle; p=7: type (7,2,1), so its square is a 7-cycle
+ok   specialised polynomial is separable over Q
+ok   derangements of 10 letters / 10! = 16481/44800 = 16481/44800
+     empirical proportion of primes < 60000 with no root mod p: 2236/6011 = 0.3720  (16481/44800 = 0.3679)
+ok   empirical frequency agrees with the Chebotarev density to two percent
+     physical target (c=1): (Fraction(1, 1), Fraction(23, 58), Fraction(-17491, 9280), Fraction(-79231, 37120))
+     p=7: brute-force F_p-preimages of the physical target = 1; roots of R mod p = 1; separable: True
+ok   p=7: preimage count equals number of F_p-roots of R
+     p=11: brute-force F_p-preimages of the physical target = 2; roots of R mod p = 2; separable: True
+ok   p=11: preimage count equals number of F_p-roots of R
+     p=13: brute-force F_p-preimages of the physical target = 1; roots of R mod p = 1; separable: True
+ok   p=13: preimage count equals number of F_p-roots of R
+     p=17: brute-force F_p-preimages of the physical target = 0; roots of R mod p = 0; separable: True
+ok   p=17: preimage count equals number of F_p-roots of R
+     p=19: brute-force F_p-preimages of the physical target = 0; roots of R mod p = 0; separable: True
+ok   p=19: preimage count equals number of F_p-roots of R
+     p=23: brute-force F_p-preimages of the physical target = 1; roots of R mod p = 1; separable: True
+ok   p=23: preimage count equals number of F_p-roots of R
+elapsed 18.3s
+PASS
