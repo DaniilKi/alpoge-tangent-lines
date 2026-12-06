@@ -1,0 +1,7 @@
+leanrun: compiling lean/AlpogeEquiv05.lean
+'AlpogeEquiv05.tangent_identity' depends on axioms: [propext, Quot.sound]
+'AlpogeEquiv05.numerator_P' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlpogeEquiv05.numerator_Q' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlpogeEquiv05.third_coordinate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlpogeEquiv05.det_bookkeeping' depends on axioms: [propext, Classical.choice, Quot.sound]
+leanrun: exit 0

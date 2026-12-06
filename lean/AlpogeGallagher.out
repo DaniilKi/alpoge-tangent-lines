@@ -1,0 +1,6 @@
+leanrun: compiling lean/AlpogeGallagher.lean
+'AlpogeGallagher.P_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlpogeGallagher.Q_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlpogeGallagher.R_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlpogeGallagher.det_bookkeeping' depends on axioms: [propext, Classical.choice, Quot.sound]
+leanrun: exit 0

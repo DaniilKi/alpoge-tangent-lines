@@ -1,0 +1,18 @@
+leanrun: compiling lean/AlpogeGao.lean
+lean/AlpogeGao.lean:91:15: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+lean/AlpogeGao.lean:92:15: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+lean/AlpogeGao.lean:93:26: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'AlpogeGao.graph_relation_abstract' depends on axioms: [propext, Quot.sound]
+'AlpogeGao.graph_relation' depends on axioms: [propext, Quot.sound]
+'AlpogeGao.a2_sq' depends on axioms: [propext, Quot.sound]
+'AlpogeGao.disc_h1' depends on axioms: [propext, Quot.sound]
+'AlpogeGao.E_identity' depends on axioms: [propext, Quot.sound]
+'AlpogeGao.disc_H' depends on axioms: [propext, Quot.sound]
+'AlpogeGao.omitted_curve' depends on axioms: [propext, Classical.choice, Quot.sound]
+leanrun: exit 0

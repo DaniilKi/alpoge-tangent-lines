@@ -2,7 +2,7 @@
 
 **Daniil Kiselev · Expository note**
 
-[One-page proof (PDF)](03-Alpoge-fibres.pdf) · [Hand proof](03-Alpoge-fibres.md) · [Exact checker](check_map.py)
+[One-page proof (PDF)](03-Alpoge-fibres.pdf) · [Hand proof](03-Alpoge-fibres.md) · [Exact checker](check_map.py) · [More exact checks](checks/run_alpoge_note.sh) · [Lean](lean/run_alpoge_note.sh)
 
 How can a polynomial map with constant nonzero Jacobian send three distinct inputs to the same point? One change of coordinates makes each line in Alpöge’s example tangent to a parametrized curve. Different tangents meet. An inverse cubic then counts the preimages, with a separate contribution from the plane $x=0$.
 
@@ -12,6 +12,8 @@ Levent Alpöge constructed the map. David Speyer gave the tangent-line interpret
 python -m pip install sympy
 python check_map.py
 ```
+
+Revised 6 December 2026 after two internal referee rounds: the note now states which parts (the fibre classification, the image) are already in Gao and in a public audit, relates the map to Gallagher's family and to paper 05, and lists its checks. Added files for this note: `checks/c03_*.py` (`bash checks/run_alpoge_note.sh`) and `lean/Alpoge*.lean` with compiler outputs (`lean/run_alpoge_note.sh`). The Lean files cover the Jacobian determinant, the collisions, non-injectivity, the algebraic identities and the fibre count; they do not model the tangent-line geometry. Review is internal (AI agents); no outside specialist has reviewed the note.
 
 ## Companion note
 

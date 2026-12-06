@@ -1,0 +1,111 @@
+leanrun: compiling lean/AlpogeCount.lean
+lean/AlpogeCount.lean:55:0: warning: automatically included section variable(s) unused in theorem `AlpogeFibres.chartP`:
+  [CharZero K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+lean/AlpogeCount.lean:59:0: warning: automatically included section variable(s) unused in theorem `AlpogeFibres.chartQ`:
+  [CharZero K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+lean/AlpogeCount.lean:76:0: warning: automatically included section variable(s) unused in theorem `AlpogeFibres.one_div_uu`:
+  [CharZero K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+lean/AlpogeCount.lean:76:30: warning: Variable name `h` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+lean/AlpogeCount.lean:116:0: warning: automatically included section variable(s) unused in theorem `AlpogeFibres.v_of_pt`:
+  [CharZero K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+lean/AlpogeCount.lean:156:0: warning: automatically included section variable(s) unused in theorem `AlpogeFibres.F_zero`:
+  [CharZero K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+lean/AlpogeCount.lean:292:21: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+lean/AlpogeCount.lean:288:0: warning: automatically included section variable(s) unused in theorem `RootCount.mem_simple_iff`:
+  [IsAlgClosed K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsAlgClosed K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+lean/AlpogeCount.lean:310:55: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+lean/AlpogeCount.lean:398:0: warning: automatically included section variable(s) unused in theorem `AlpogeFibres.eval_Hpoly`:
+  [CharZero K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+lean/AlpogeCount.lean:402:0: warning: automatically included section variable(s) unused in theorem `AlpogeFibres.eval_deriv_Hpoly`:
+  [CharZero K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+lean/AlpogeCount.lean:403:19: warning: This simp argument is unused:
+  derivative_X_pow
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Hpoly, H']
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/AlpogeCount.lean:408:44: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+lean/AlpogeCount.lean:411:0: warning: automatically included section variable(s) unused in theorem `AlpogeFibres.Hpoly_ne_zero_of_s`:
+  [CharZero K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+lean/AlpogeCount.lean:427:0: warning: automatically included section variable(s) unused in theorem `AlpogeFibres.Hpoly_natDegree_cubic`:
+  [CharZero K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+lean/AlpogeCount.lean:443:0: warning: automatically included section variable(s) unused in theorem `AlpogeFibres.ncard_A`:
+  [IsAlgClosed K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsAlgClosed K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+lean/AlpogeCount.lean:453:37: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+lean/AlpogeCount.lean:478:37: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+'AlpogeFibres.fibre_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlpogeFibres.pt_injOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlpogeFibres.fibre_zero_of_ne' depends on axioms: [propext, Quot.sound]
+'AlpogeFibres.fibre_zero_of_eq' depends on axioms: [propext, Quot.sound]
+'AlpogeFibres.not_mem_image_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RootCount.simple_card_cubic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RootCount.simple_card_quad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlpogeFibres.fibre_ncard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlpogeFibres.fibre_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RootCount.simple_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+leanrun: exit 0
