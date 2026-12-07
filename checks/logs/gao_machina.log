@@ -1,0 +1,15 @@
+ok   parse: E2, E3, gamma at Y* proportional to Machina A, B, Gamma (ratios 9280, 37120, 58)
+ok   parse: w2-resultant degree 10, normalised top coefficients [20480, -51200, 57600, 222720*Y1 - 126720] match Machina (2)
+ok   parse: det J(F5) = 160/29 at 3 random rational points: [160/29, 160/29, 160/29]
+R_Y(w1) at Y=(51/116,0,0): degree 10  factor list (deg, mult): [(1, 2), (8, 1)]
+ok   R_Y has 9 distinct roots: w1=0 double, 8 simple
+ok   projection w1+w2: resultant degree 10, squarefree -> 10 distinct solutions (w1,w2)
+ok   E2 = E3 = gamma = 0 has no solution (Groebner basis {1}) -> all 10 solutions have gamma != 0
+ok   dim Q[w1,w2]/(E2,E3) = 10
+sweep solutions with w1 = 0 (w1, w2, gamma): [(0, 0, 51/116), (0, 17/40, -51/116)]
+ok   two distinct solutions over w1 = 0, both gamma != 0
+  physical point {'x': 116/51, 'y': -663/1856, 'z': -2863701/49948672, 't': -109152803907/672109330432}  F5 = [1, 51/116, 0, 0]
+  physical point {'x': -116/51, 'y': 8517/9280, 'z': -27318303/249743360, 't': 13634865277203/16802733260800}  F5 = [1, 51/116, 0, 0]
+ok   both lifts are distinct physical points with F5 = (1, 51/116, 0, 0)
+Conclusion: the fibre has 10 points, the set of roots w1 of R_Y with gamma != 0 has 9 elements.
+PASS
